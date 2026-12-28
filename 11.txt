@@ -1,2 +1,0 @@
-screen-scale-filter
-画面を拡大・縮小したときの絵とペンの読み取り方を Scratch に合わせる

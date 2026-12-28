@@ -1,2 +1,0 @@
-bubble-numbers
-吹き出しの数字を Scratch と同じ見た目で出す
