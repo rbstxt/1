@@ -1,0 +1,2 @@
+nan-motion
+動きとペンに渡した NaN を Scratch と同じく扱う

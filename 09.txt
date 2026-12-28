@@ -1,0 +1,2 @@
+legacy-reporters
+何も返さない古いブロックと、知らない「〜より大きいとき」を Scratch と同じく扱う

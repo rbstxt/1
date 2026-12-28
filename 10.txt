@@ -1,0 +1,2 @@
+bubble-shape
+吹き出しを Scratch と同じ形、位置、折り返しで描く
